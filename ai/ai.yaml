@@ -1,6 +1,6 @@
 # 名称: ai（中国大陆境外 AI 服务域名）
-# 更新时间: 2026-11-23 09:38:50 (Asia/Shanghai, UTC+8)
-# 规则数: 286
+# 更新时间: 2026-12-04 22:23:00 (Asia/Shanghai, UTC+8)
+# 规则数: 289
 # 仓库: https://github.com/resucdueff/proxylist
 # 生成脚本: scripts/build_ai.py
 # 来源:
@@ -111,6 +111,7 @@ payload:
   - DOMAIN-SUFFIX,opal.google
   - DOMAIN-SUFFIX,opal.google.com
   - DOMAIN-SUFFIX,stitch.withgoogle.com
+  - DOMAIN-SUFFIX,tabletop.google
   # Google - Jules
   - DOMAIN-SUFFIX,jules.google
   - DOMAIN-SUFFIX,jules.google.com
@@ -130,6 +131,8 @@ payload:
   # Google - DeepMind
   - DOMAIN-SUFFIX,deepmind.com
   - DOMAIN-SUFFIX,deepmind.google
+  # Google - Gemma
+  - DOMAIN-SUFFIX,gemma.ai
   # Google - 其他 AI 接口
   - DOMAIN-SUFFIX,aida.googleapis.com
   # xAI - Grok
@@ -310,6 +313,8 @@ payload:
   - DOMAIN-SUFFIX,gamma.app
   # Proton - Lumo
   - DOMAIN-SUFFIX,lumo.proton.me
+  # World Labs - Atlas
+  - DOMAIN-SUFFIX,worldlabs.ai
   # 其他 - 未分类
   - DOMAIN-SUFFIX,ai.com
   - DOMAIN-SUFFIX,ancher.ai
