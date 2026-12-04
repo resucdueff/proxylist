@@ -30,8 +30,12 @@ DOMAIN-SUFFIX,notebooklm.google.com
 DOMAIN-SUFFIX,notebooklm.google
 DOMAIN-SUFFIX,labs.google
 DOMAIN-SUFFIX,labs.google.com
+# Google Labs Tabletop（labs.google 覆盖不到）
+DOMAIN-SUFFIX,tabletop.google
 DOMAIN-SUFFIX,deepmind.google
 DOMAIN-SUFFIX,deepmind.com
+# Gemma 官方文档站（v2fly 社区列表；deepmind.google 覆盖不到）
+DOMAIN-SUFFIX,gemma.ai
 DOMAIN-SUFFIX,jules.google
 DOMAIN-SUFFIX,antigravity.google
 # Google Antigravity（关键字，匹配面较宽，已确认）
@@ -193,3 +197,6 @@ DOMAIN-SUFFIX,heal.dev
 
 # Proton Lumo（仅专用子域，不含邮箱 / VPN 等其他 Proton 服务）
 DOMAIN-SUFFIX,lumo.proton.me
+
+# World Labs（李飞飞团队；Atlas 已公开）
+DOMAIN-SUFFIX,worldlabs.ai
