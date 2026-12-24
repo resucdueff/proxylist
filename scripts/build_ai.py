@@ -63,6 +63,7 @@ GROUPS = [
     (S_INTL, 'Google - DeepMind', ['deepmind']),
     (S_INTL, 'Google - Gemma', ['gemma.ai']),
     (S_INTL, 'Google - 其他 AI 接口', ['aida.googleapis.com']),
+    (S_INTL, 'Google - 搜索 AI Mode（g.ai）', ['g.ai']),
     (S_INTL, 'xAI - Grok', ['grok.com', 'grok.x.com']),
     (S_INTL, 'xAI - Grokipedia', ['grokipedia.com']),
     (S_INTL, 'xAI - 官网 / API', ['x.ai']),
@@ -109,6 +110,9 @@ GROUPS = [
     (S_INTL, 'Amazon - Kiro', ['kiro.dev']),
     (S_INTL, 'SST - OpenCode', ['opencode.ai']),
     (S_INTL, 'Zed - Agent Client Protocol', ['agentclientprotocol.com']),
+    (S_INTL, 'Lovable - Lovable', ['lovable.dev', 'lovable.app', 'lovableproject.com']),
+    (S_INTL, 'Vercel - v0', ['v0.dev', 'v0.app']),
+    (S_INTL, 'StackBlitz - Bolt', ['bolt.new']),
     (S_INTL, 'Replicate - Replicate', ['replicate.com', 'replicate.delivery']),
     (S_INTL, 'Together AI - Together', ['together.ai', 'together.xyz']),
     (S_INTL, 'Groq - Groq', ['groq.com']),
@@ -133,6 +137,9 @@ GROUPS = [
     (S_INTL, 'Gamma - Gamma', ['gamma.app']),
     (S_INTL, 'Proton - Lumo', ['lumo.proton.me']),
     (S_INTL, 'World Labs - Atlas', ['worldlabs.ai']),
+    (S_INTL, 'Undetectable AI - Undetectable AI', ['undetectable.ai']),
+    (S_INTL, 'HeyOpen - HeyOpen', ['heyopen.ai']),
+    (S_INTL, 'Thinking Machines Lab - Thinking Machines', ['thinkingmachines.ai']),
     (S_CN, 'Moonshot - Kimi intl', ['kimi.ai']),
     (S_CN, 'Moonshot - API intl', ['moonshot.ai']),
     (S_CN, 'Kuaishou - Kling intl', ['klingai.com', 'kling.ai']),
@@ -168,6 +175,7 @@ GROUPS = [
     (S_CN, 'VAST - Tripo', ['tripo3d.ai']),
     (S_CN, 'LiblibAI - Lovart', ['lovart.ai']),
     (S_CN, 'Sider - Sider', ['sider.ai']),
+    (S_CN, 'Meituan - Tabbit intl', ['tabbit.ai']),
 ]
 OTHER = (S_INTL, "其他 - 未分类")
 

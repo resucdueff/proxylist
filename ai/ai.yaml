@@ -1,6 +1,6 @@
 # 名称: ai（中国大陆境外 AI 服务域名）
-# 更新时间: 2026-12-04 22:23:00 (Asia/Shanghai, UTC+8)
-# 规则数: 289
+# 更新时间: 2026-12-25 01:33:11 (Asia/Shanghai, UTC+8)
+# 规则数: 300
 # 仓库: https://github.com/resucdueff/proxylist
 # 生成脚本: scripts/build_ai.py
 # 来源:
@@ -135,6 +135,8 @@ payload:
   - DOMAIN-SUFFIX,gemma.ai
   # Google - 其他 AI 接口
   - DOMAIN-SUFFIX,aida.googleapis.com
+  # Google - 搜索 AI Mode（g.ai）
+  - DOMAIN-SUFFIX,g.ai
   # xAI - Grok
   - DOMAIN-SUFFIX,grok.com
   - DOMAIN-SUFFIX,grok.x.com
@@ -262,6 +264,15 @@ payload:
   - DOMAIN-SUFFIX,opencode.ai
   # Zed - Agent Client Protocol
   - DOMAIN-SUFFIX,agentclientprotocol.com
+  # Lovable - Lovable
+  - DOMAIN-SUFFIX,lovable.app
+  - DOMAIN-SUFFIX,lovable.dev
+  - DOMAIN-SUFFIX,lovableproject.com
+  # Vercel - v0
+  - DOMAIN-SUFFIX,v0.app
+  - DOMAIN-SUFFIX,v0.dev
+  # StackBlitz - Bolt
+  - DOMAIN-SUFFIX,bolt.new
   # Replicate - Replicate
   - DOMAIN-SUFFIX,replicate.com
   - DOMAIN-SUFFIX,replicate.delivery
@@ -315,6 +326,12 @@ payload:
   - DOMAIN-SUFFIX,lumo.proton.me
   # World Labs - Atlas
   - DOMAIN-SUFFIX,worldlabs.ai
+  # Undetectable AI - Undetectable AI
+  - DOMAIN-SUFFIX,undetectable.ai
+  # HeyOpen - HeyOpen
+  - DOMAIN-SUFFIX,heyopen.ai
+  # Thinking Machines Lab - Thinking Machines
+  - DOMAIN-SUFFIX,thinkingmachines.ai
   # 其他 - 未分类
   - DOMAIN-SUFFIX,ai.com
   - DOMAIN-SUFFIX,ancher.ai
@@ -427,3 +444,5 @@ payload:
   - DOMAIN-SUFFIX,lovart.ai
   # Sider - Sider
   - DOMAIN-SUFFIX,sider.ai
+  # Meituan - Tabbit intl
+  - DOMAIN-SUFFIX,tabbit.ai
