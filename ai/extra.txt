@@ -200,3 +200,29 @@ DOMAIN-SUFFIX,lumo.proton.me
 
 # World Labs（李飞飞团队；Atlas 已公开）
 DOMAIN-SUFFIX,worldlabs.ai
+
+# AI 建站 / 编程工具（2026-12 新增，用户确认）
+# Lovable：AI 建站 / 应用生成
+DOMAIN-SUFFIX,lovable.dev
+DOMAIN-SUFFIX,lovable.app
+DOMAIN-SUFFIX,lovableproject.com
+# Vercel v0：AI 前端生成
+DOMAIN-SUFFIX,v0.dev
+DOMAIN-SUFFIX,v0.app
+# Bolt：StackBlitz 的 AI 全栈开发
+DOMAIN-SUFFIX,bolt.new
+
+# AI 浏览器 / AI 检测（2026-12 新增，用户确认）
+# Tabbit 国际版：美团 AI 浏览器（仅海外站 tabbit.ai，不含国内站 tabbit.com）
+DOMAIN-SUFFIX,tabbit.ai
+# Undetectable AI
+DOMAIN-SUFFIX,undetectable.ai
+
+# Google 搜索 AI Mode 短域名（2026-12 新增，用户确认）
+DOMAIN-SUFFIX,g.ai
+
+# 网上看到的可选域名（2026-12 新增，用户确认）
+# HeyOpen
+DOMAIN-SUFFIX,heyopen.ai
+# Thinking Machines Lab（覆盖 playground.thinkingmachines.ai）
+DOMAIN-SUFFIX,thinkingmachines.ai
